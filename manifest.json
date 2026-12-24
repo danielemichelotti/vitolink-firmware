@@ -6,7 +6,7 @@
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
                                    "path":  "vitolink-0.1.0.ota.bin",
-                                   "md5":  "6af2c3999384ce1c6d703af6fdacbc70",
+                                   "md5":  "ee10facc7d72a36067daf47ea30b875d",
                                    "summary":  "Prima versione"
                                }
                    }
