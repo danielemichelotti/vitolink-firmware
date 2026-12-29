@@ -1,13 +1,13 @@
 {
     "name":  "VitoLink",
-    "version":  "0.1.1",
+    "version":  "0.1.2",
     "builds":  [
                    {
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
-                                   "path":  "vitolink-0.1.1.ota.bin",
-                                   "md5":  "dc2c1c2265e8a3109491536a9635f982",
-                                   "summary":  "Sezione Rete (DHCP, statico, Wi-Fi, access point), microSD, scarico dei dati, nuovi pin della testina"
+                                   "path":  "vitolink-0.1.2.ota.bin",
+                                   "md5":  "6487c02fe2f83e79571e5dbdec4359bb",
+                                   "summary":  "Barra di avanzamento durante l\u0027installazione"
                                }
                    }
                ]
