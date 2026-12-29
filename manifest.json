@@ -1,13 +1,13 @@
 {
     "name":  "VitoLink",
-    "version":  "0.1.3",
+    "version":  "0.1.4",
     "builds":  [
                    {
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
-                                   "path":  "vitolink-0.1.3.ota.bin",
-                                   "md5":  "bfa549ef16231cb2fedd829e058332ce",
-                                   "summary":  "Versione di prova per la barra di avanzamento: nessun\u0027altra modifica"
+                                   "path":  "vitolink-0.1.4.ota.bin",
+                                   "md5":  "7082f727231e76b81b03b2da055edccb",
+                                   "summary":  "Salvataggio e ripristino delle impostazioni e dei parametri della caldaia; corretta la barra di avanzamento"
                                }
                    }
                ]
